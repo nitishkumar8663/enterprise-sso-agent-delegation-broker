@@ -1,0 +1,22 @@
+PASS: 1 health endpoint answers ({"status": "ok"})
+PASS: 2 discovery lists authorize and token endpoints
+PASS: 3 alice logs in through OIDC and gets a token (scope granted: read)
+PASS: 4 alice asked for write, token carries read only
+PASS: 5 userinfo returns alice profile
+PASS: 6 alice reads 3 acme rows, 0 globex rows
+PASS: 7 alice write refused with insufficient scope
+PASS: 8 bob keeps read and write
+PASS: 9 bob writes a row
+PASS: 10 bob reads back 4 acme rows
+PASS: 11 Postgres RLS: acme sees 3 rows, 0 globex rows
+PASS: 12 Postgres RLS refuses a cross-tenant insert
+PASS: 13 Postgres RLS: globex still sees its own 2 rows
+PASS: 14 SCIM creates hank
+PASS: 15 SCIM renames hank
+PASS: 16 SCIM deactivates hank
+PASS: 17 deactivated hank cannot log in
+PASS: 18 fixture SAML assertion validates
+PASS: 19 tampered SAML assertion rejected
+PASS: 20 audit hash chain verifies (7 events)
+token mint wall time for the demo login: 6.4 ms
+DEMO DONE: 20 steps passed
